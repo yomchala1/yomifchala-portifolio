@@ -59,7 +59,7 @@ om: {
 },
 
   am: {
-    home: 'الرئيسية', about: 'ስለ እኔ', skills: 'ክህሎቶች',
+    home: 'ቤት', about: 'ስለ እኔ', skills: 'ክህሎቶች',
     projects: 'ፕሮጀክቶች', certificates: 'ሰርተፊኬቶች', education: 'ትምህርት', contact: 'አግኙኝ',
     greeting: 'ሰላም፣ እኔ',
     role: 'የInformation Systems ተማሪ | የFull-Stack Developer ሙያ ተማሪ',
@@ -299,13 +299,23 @@ function App() {
             {t.email} ↗
           </a>
           <div className="social-links">
-            <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a>
-            <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+            <a href="https://github.com/yomchala1" target="_blank" rel="noreferrer">GitHub↗</a>
+            <a href="https://www.linkedin.com/yomchala1" target="_blank" rel="noreferrer">LinkedIn↗</a>
+            <a href="https://t.me/Yomi53" target="_blank" rel="noreferrer">Telegram↗</a>
+            <a href="https://www.facebook.com/yomchala1" target="_blank" rel="noreferrer">Facebook↗</a>
           </div>
+          <div className="contact-detail">
+      <span className="contact-icon">☎</span>
+      <a href="tel:+251922758805"> +251 921 394 946</a>
+    </div>
+
+    <div className="contact-detail">
+      <span className="contact-icon">📍</span>
+      <span> Finfine, Oromia, Ethiopia</span>
+    </div>
           <p className="note">Oromummaan Dhiiga!</p>
         </section>
       </main>
-
       <footer className="footer">
         <a className="logo" href="#home">YC<span>.</span></a>
         <p>© {new Date().getFullYear()} Yomif Chala {t.footer}</p>

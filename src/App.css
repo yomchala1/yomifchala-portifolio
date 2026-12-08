@@ -613,3 +613,27 @@ button, select {
     grid-template-columns: 1fr;
   }
 }
+
+.contact-detail {
+  margin-top: 15px;;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 12px;
+  font-family: sans-serif;
+  font-size: 13px;
+}
+
+.contact-detail a {
+  color: #d4cdf0;
+  text-decoration: none;
+}
+
+@media (max-width: 480px) {
+  .contact-card {
+    padding: 18px;
+  }
+
+  .contact-socials {
+    gap: 8px;
+  }
+}
